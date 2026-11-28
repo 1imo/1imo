@@ -3,12 +3,15 @@
 ┌──(1imo㉿github)-[~]
 └─$ neofetch
 
-.---------------------.      USER      TIMO HOYLAND
-| o o o               |      LOCATION  NOTTINGHAM ENGLAND
-|---------------------|      STATUS    ALIVE
-| > _                 |      
-|                     |      
-'---------------------'     
+.-----------------------.      USER      TIMO HOYLAND
+| o o o                 |      LOCATION  NOTTINGHAM ENGLAND
+|-----------------------|      STATUS    ALIVE
+| > _                   |      
+|                       | 
+|                       |      
+'-----------------------'     
+
+
 
 ┌──(1imo㉿github)-[~]
 └─$ cat profile.toml

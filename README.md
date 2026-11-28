@@ -3,12 +3,12 @@
 ┌──(1imo㉿github)-[~]
 └─$ neofetch
 
-.---------------------.      USER      Timo Hoyland
-| o o o               |      HANDLE    1imo
-|---------------------|      ROLE      Who knows at this point
-| > _                 |      FOCUS     Humanity
-|                     |      LOCATION  United Kingdom
-'---------------------'      STATUS    Alive
+.---------------------.      USER      TIMO HOYLAND
+| o o o               |      LOCATION  NOTTINGHAM ENGLAND
+|---------------------|      STATUS    ALIVE
+| > _                 |      
+|                     |      
+'---------------------'     
 
 ┌──(1imo㉿github)-[~]
 └─$ cat profile.toml
@@ -19,14 +19,14 @@ process/
 automation/
 
 [projects]
-Most of my repositories are private.
-I use https://github.com/NottInfra/boilerplate to bootstrap apps quickly.
+Most of my repositories are private but my application boilerplate template is public!
+https://github.com/NottInfra/boilerplate
 And I have something similar for managed devices and servers too.
 
 [system_preferences]
-kubernetes              = "surprisingly-simple"
-linux                   = "no-IIS-ha-ha-ha"
-powershell              = "classes-got-to-me"
+kubernetes              = "because we already have enough to think abt"
+linux                   = "because IIS is awful"
+powershell              = "because I despised OOP until I saw Bash"
 
 [about]
 Check out my blog below!

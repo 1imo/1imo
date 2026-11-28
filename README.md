@@ -24,6 +24,7 @@ automation/
 [projects]
 Most of my repositories are private but my application boilerplate template is public!
 https://github.com/NottInfra/boilerplate
+Checking out the .cursor rules will probs give you some idea of the hosted services.
 
 
 [system_preferences]

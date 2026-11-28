@@ -18,18 +18,21 @@ people/
 process/
 automation/
 
+
 [projects]
 Most of my repositories are private but my application boilerplate template is public!
 https://github.com/NottInfra/boilerplate
-And I have something similar for managed devices and servers too.
+
 
 [system_preferences]
 kubernetes              = "because we already have enough to think abt"
 linux                   = "because IIS is awful"
 powershell              = "because I despised OOP until I saw Bash"
 
+
 [about]
-Check out my blog below!
+Check out my blog!
+https://timohoyland.co.uk
 
 ```
 

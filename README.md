@@ -23,7 +23,7 @@ automation/
 
 [projects]
 Most of my repositories are private but my application boilerplate template is public!
-https://github.com/NottInfra/boilerplate
+https://github.com/1imo/boilerplate
 Checking out the .cursor rules will probs give you some idea of the hosted services.
 
 
@@ -39,4 +39,4 @@ https://timohoyland.co.uk
 
 ```
 
-<p align="center"> <a href="https://timohoyland.co.uk"><img src="https://img.shields.io/badge/WEBSITE-timohoyland.co.uk-111111?style=for-the-badge&logo=rss&logoColor=white"></a>&nbsp; <a href="https://github.com/NottInfra/boilerplate"><img src="https://img.shields.io/badge/PROJECT-BOILERPLATE-111111?style=for-the-badge&logo=github&logoColor=white"></a> </p>
+<p align="center"> <a href="https://timohoyland.co.uk"><img src="https://img.shields.io/badge/WEBSITE-timohoyland.co.uk-111111?style=for-the-badge&logo=rss&logoColor=white"></a>&nbsp; <a href="https://github.com/1imo/boilerplate"><img src="https://img.shields.io/badge/PROJECT-BOILERPLATE-111111?style=for-the-badge&logo=github&logoColor=white"></a> </p>

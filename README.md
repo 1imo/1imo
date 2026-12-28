@@ -22,7 +22,7 @@ automation/
 
 
 [projects]
-Only my application boilerplate template is public. Link below!
+Only my application boilerplate template is public. Link below !
 
 [about]
 Check out my blog!

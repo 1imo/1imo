@@ -22,16 +22,7 @@ automation/
 
 
 [projects]
-Most of my repositories are private but my application boilerplate template is public!
-https://github.com/1imo/boilerplate
-Checking out the .cursor rules will probs give you some idea of the hosted services.
-
-
-[system_preferences]
-kubernetes              = "because we already have enough to think abt"
-linux                   = "because IIS is awful"
-powershell              = "because I despised OOP until I saw Bash"
-
+Only my application boilerplate template is public. Link below!
 
 [about]
 Check out my blog!

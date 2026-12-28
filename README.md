@@ -26,6 +26,8 @@ Check out my blog. Link below !
 [projects]
 Only my application boilerplate template is public. Link below !
 
+┌──(1imo㉿github)-[~]
+└─$
 ```
 
 

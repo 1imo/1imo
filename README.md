@@ -20,13 +20,12 @@ people/
 process/
 automation/
 
+[about]
+Check out my blog. Link below !
 
 [projects]
 Only my application boilerplate template is public. Link below !
 
-[about]
-Check out my blog!
-https://timohoyland.co.uk
 
 ```
 

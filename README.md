@@ -21,10 +21,10 @@ process/
 automation/
 
 [about]
-Check out my blog. Link below !
+Check out my blog. Link below .
 
 [projects]
-My application boilerplate template is public. Link below !
+My service boilerplate is public. Link below .
 
 ┌──(1imo㉿github)-[~]
 └─$
